@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+
+@layer base {
+    :root {
+        /* Core Colors */
+        --color-background: #FEFEFE; /* warm-white */
+        --color-foreground: #2C2C2C; /* near-black */
+        --color-border: #F8F8F6; /* warm-gray-50 */
+        --color-input: #FFFFFF; /* white */
+        --color-ring: #D2691E; /* terracotta */
+
+        /* Card Colors */
+        --color-card: #FFFFFF; /* white */
+        --color-card-foreground: #2C2C2C; /* near-black */
+
+        /* Popover Colors */
+        --color-popover: #FFFFFF; /* white */
+        --color-popover-foreground: #2C2C2C; /* near-black */
+
+        /* Muted Colors */
+        --color-muted: #F8F8F6; /* warm-gray-50 */
+        --color-muted-foreground: #6B6B6B; /* gray-500 */
+
+        /* Primary Colors */
+        --color-primary: #D2691E; /* terracotta */
+        --color-primary-foreground: #FFFFFF; /* white */
+
+        /* Secondary Colors */
+        --color-secondary: #8FBC8F; /* sage-green */
+        --color-secondary-foreground: #FFFFFF; /* white */
+
+        /* Accent Colors */
+        --color-accent: #F4A460; /* sandy-brown */
+        --color-accent-foreground: #2C2C2C; /* near-black */
+
+        /* Destructive Colors */
+        --color-destructive: #CD5C5C; /* muted-red */
+        --color-destructive-foreground: #FFFFFF; /* white */
+
+        /* Success Colors */
+        --color-success: #228B22; /* forest-green */
+        --color-success-foreground: #FFFFFF; /* white */
+
+        /* Warning Colors */
+        --color-warning: #FF8C00; /* warm-orange */
+        --color-warning-foreground: #FFFFFF; /* white */
+
+        /* Error Colors */
+        --color-error: #CD5C5C; /* muted-red */
+        --color-error-foreground: #FFFFFF; /* white */
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    .shadow-warm {
+        box-shadow: 0 2px 8px rgba(210, 105, 30, 0.1);
+    }
+
+    .shadow-warm-md {
+        box-shadow: 0 4px 12px rgba(210, 105, 30, 0.12);
+    }
+
+    .shadow-warm-lg {
+        box-shadow: 0 8px 24px rgba(210, 105, 30, 0.15);
+    }
+
+    .animate-smooth {
+        transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .animate-smooth-slow {
+        transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+}
